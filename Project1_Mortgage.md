@@ -4,7 +4,7 @@ Problem
 ***
 
 Solution
-
+''''
 ''' ruby
 import java.text.NumberFormat;
 import java.util.Scanner;
@@ -29,7 +29,6 @@ public class Mortage {
         double mortgage = principal
                 * (monthlyInterest * Math.pow(1 + monthlyInterest, numberOfPayments))
                 / (Math.pow(1 + monthlyInterest, numberOfPayments) -1);
-
         //输出 currency $
         String mortgageFormatted = NumberFormat.getCurrencyInstance().format(mortgage);
         System.out.println("Mortgage: " + mortgageFormatted);
@@ -37,5 +36,6 @@ public class Mortage {
     }
 }
 '''
+''''
 
 > ![image](https://user-images.githubusercontent.com/115369034/194767414-5cd85a09-f061-4bfd-bc5d-9143be6fce5e.png)
